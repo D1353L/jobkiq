@@ -9,6 +9,6 @@ gem 'irb'
 
 gem 'rspec', '~> 3.13'
 
-gem 'rubocop', '~> 1.8'
+gem 'rubocop', '~> 1.82'
 
 gem 'mock_redis'
